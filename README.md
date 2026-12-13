@@ -16,8 +16,7 @@ I'm a student developer and product builder based in Tokyo. I build web, mobile,
   <tr>
     <td width="40%" align="center" valign="middle">
       <a href="https://github.com/TakeruF/android-perapp-language-selector">
-        <img src="https://raw.githubusercontent.com/TakeruF/android-perapp-language-selector/main/docs/screenshots/list.png" alt="Per-App Language app list showing locale overrides" height="330" />
-        <img src="https://raw.githubusercontent.com/TakeruF/android-perapp-language-selector/main/docs/screenshots/picker.png" alt="Per-App Language locale picker" height="330" />
+        <img src="assets/per-app-language.png" alt="Per-App Language app list and language picker" width="100%" />
       </a>
     </td>
     <td width="60%" valign="top">
