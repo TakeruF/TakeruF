@@ -1,10 +1,8 @@
-[Portfolio · All products](https://takeruf.com/work)
-
-<div align="center">
-
-<a href="https://github.com/TakeruF/cn">简体中文主页 →</a>
-
-</div>
+<p align="center">
+  <strong><a href="https://takeruf.com/">takeruf.com ↗</a></strong> ·
+  <a href="https://takeruf.com/en/work">All projects</a> ·
+  <a href="https://takeruf.com/zh/work">中文作品集</a>
+</p>
 
 ## Hi, I'm Takeru
 
