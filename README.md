@@ -40,8 +40,8 @@ I'm a student developer and product builder based in Tokyo. I build web, mobile,
       <p><strong>Platform:</strong> macOS 14+ · Apple Silicon</p>
       <p>
         <a href="https://takeruf.com/projects/androp">Product</a> ·
-        <a href="https://github.com/TakeruF/cn-android-share/releases/latest">Download</a> ·
-        <a href="https://github.com/TakeruF/cn-android-share">Repository</a>
+        <a href="https://github.com/TakeruF/androp/releases/latest">Download</a> ·
+        <a href="https://github.com/TakeruF/androp">Repository</a>
       </p>
     </td>
   </tr>
@@ -106,11 +106,12 @@ I'm a student developer and product builder based in Tokyo. I build web, mobile,
     <td width="60%" valign="top">
       <h3>Hanlu Dict</h3>
       <p>A Chinese dictionary for Japanese, Simplified Chinese, and pinyin lookup. Check definitions, pronunciation, examples, and HSK levels, then review saved words in Hanlu.</p>
-      <p><strong>Platforms:</strong> Web · iOS</p>
+      <p><strong>Platforms:</strong> Web · iOS · Android</p>
       <p>
         <a href="https://dict.hanlu.app/about">Product</a> ·
         <a href="https://dict.hanlu.app">Web dictionary</a> ·
-        <a href="https://apps.apple.com/jp/app/hanlu-dict/id6776096856">App Store</a>
+        <a href="https://apps.apple.com/jp/app/hanlu-dict/id6776096856">App Store</a> ·
+        <a href="https://play.google.com/store/apps/details?id=com.hanlu.dict">Google Play</a>
       </p>
     </td>
   </tr>
